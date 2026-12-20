@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Kiana Dayhim</title>
+  <meta name="description" content="Get in touch with Kiana Dayhim — contact form, email, WhatsApp and social links." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Kiana Dayhim — home">
+        <span class="brand-name">Kiana Dayhim</span>
+        <span class="brand-role">Graphic &amp; UI/UX Designer</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="works.html">Work</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="is-active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">Say Hello</p>
+      <h1>Contact</h1>
+      <p>Have a project, a collaboration or a question? Send me a message and I&rsquo;ll get back to you as soon as I can.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight" style="padding-top: 24px;">
+    <div class="container contact-layout">
+
+      <!-- form -->
+      <form class="contact-form" action="#" method="post" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="What is this about?" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project…" required></textarea>
+        </div>
+        <div>
+          <button class="btn btn--primary" type="submit">
+            Send Message
+            <img class="btn__icon btn__icon--white" src="assets/Icons/Arrow-Right.svg" alt="" width="18" height="18" />
+          </button>
+        </div>
+      </form>
+
+      <!-- aside -->
+      <div class="contact-aside">
+        <div class="contact-card">
+          <img src="assets/Icons/Email.svg" alt="" />
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:hello@kianadayhim.com">hello@kianadayhim.com</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <img src="assets/Illustrations &amp; Images/Logos/Whatsapp.svg" alt="" />
+          <div>
+            <h3>WhatsApp</h3>
+            <a href="#">Message me</a>
+          </div>
+        </div>
+
+        <div class="contact-card" style="flex-direction: column; align-items: flex-start; gap: 14px;">
+          <h3>Social &amp; Portfolio</h3>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram"><img src="assets/Illustrations &amp; Images/Logos/Instagram.svg" alt="Instagram" /></a>
+            <a href="#" aria-label="Dribbble"><img src="assets/Illustrations &amp; Images/Logos/Dribbble.svg" alt="Dribbble" /></a>
+            <a href="#" aria-label="Behance"><img src="assets/Illustrations &amp; Images/Logos/Behance.svg" alt="Behance" /></a>
+          </div>
+        </div>
+
+        <div class="contact-art">
+          <img src="assets/Illustrations &amp; Images/Contact-CatIllustration.png" alt="Illustration of a cat" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-name">Kiana Dayhim</span>
+          <p>Graphic designer, UI/UX designer and illustrator. Available for commissions and collaborations.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="works.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Elsewhere</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Dribbble</a>
+          <a href="#">Behance</a>
+          <a href="mailto:hello@kianadayhim.com">Email</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Kiana Dayhim. All rights reserved.</span>
+        <div class="social-row">
+          <a href="#" aria-label="Behance"><img src="assets/Illustrations &amp; Images/Logos/Behance.svg" alt="Behance" /></a>
+          <a href="#" aria-label="Dribbble"><img src="assets/Illustrations &amp; Images/Logos/Dribbble.svg" alt="Dribbble" /></a>
+          <a href="#" aria-label="Instagram"><img src="assets/Illustrations &amp; Images/Logos/Instagram.svg" alt="Instagram" /></a>
+          <a href="mailto:hello@kianadayhim.com" aria-label="Email"><img src="assets/Illustrations &amp; Images/Logos/Gmail.svg" alt="Email" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
